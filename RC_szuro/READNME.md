@@ -1,4 +1,4 @@
-#RC szűrő
+# RC szűrő
 
 Szul.ido:2007.03.07
 
@@ -53,13 +53,13 @@ $fh= 7579 Hz $
 
 
 
-#RC szűrő
+# RC szűrő
 
 Szul.ido:2007.03.07
 
 Felüláteresztő Rc szűrő
 
-*Adatok*:
+*Adatok:*
 
 $R = 7 Ohm $
 $C = 3 uF$
