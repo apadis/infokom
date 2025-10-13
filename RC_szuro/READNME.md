@@ -64,6 +64,45 @@ Felüláteresztő Rc szűrő
 $R = 7 Ohm $
 $C = 3 uF$
 
+---
+
+<img width="747" height="465" alt="image" src="https://github.com/user-attachments/assets/ae85ae40-a331-4694-85de-fbc8523c387c" />
+
+---
+
+*Határfrekvencia:*   
+   
+$fh= {1 \over (2 * Pi * R * C)} $   
+$fh= {1 \over (2 * Pi * 3R * 7uF)} $   
+$fh= 7579 Hz $
+
+---   
+
+
+*Mért értékek:*
+
+|freki [Hz]	| Uki [V]  |
+|-----------|----------|
+|     100	| 0,013     |
+|     500	| 0,066    |
+|1500 |	0,194 |
+|4000 |	0,467 |
+|6500 |	0,651 |
+|7500 |	0,703 | 
+|8500 |	0,746 |
+|9500 |	0,782 |
+|12000 |	0,845 |
+|15000 |	0,892 |
+|20000|	0,935 |
+|30000|	0,965 |
+
+
+*Grafikon:*
+
+<img width="677" height="337" alt="image" src="https://github.com/user-attachments/assets/45e37146-079b-4348-ba00-f839672b9df3" />
+
+
+
 
 
 
