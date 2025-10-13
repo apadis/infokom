@@ -4,9 +4,9 @@ Szul.ido:2007.03.07
 
 Aluláteresztő Rc szűrő kapcs.
 
-*Adatok:*
-$R = 3ohm $
-$C = 7 uF $
+*Adatok  :*
+$R   = 3ohm  $
+$C   = 7 uF  $
 
 ---
 
@@ -59,10 +59,10 @@ Szul.ido:2007.03.07
 
 Felüláteresztő Rc szűrő
 
-*Adatok:*
+*Adatok  :*
 
-$R = 7 Ohm $
-$C = 3 uF$
+$  R  = 7   Ohm  $
+$  C  = 3   uF  $
 
 ---
 
