@@ -4,7 +4,8 @@ Szul.ido:2007.03.07
 
 Aluláteresztő Rc szűrő kapcs.
 
-*Adatok  :*
+*Adatok  :  *
+
 $R   = 3ohm  $
 $C   = 7 uF  $
 
