@@ -5,8 +5,8 @@ Szul.ido:2007.03.07
 Aluláteresztő Rc szűrő kapcs.
 
 *Adatok:*
-$R = 10ohm $
-$C = 2 uF $
+$R = 3ohm $
+$C = 7 uF $
 
 ---
 
@@ -18,7 +18,7 @@ $C = 2 uF $
 *Határfrekvencia:*   
    
 $fh= {1 \over (2 * Pi * R * C)} $   
-$fh= {1 \over (2 * Pi * 10R * 2uF)} $   
+$fh= {1 \over (2 * Pi * 3R * 7uF)} $   
 $fh= 7579 Hz $
 
 ---   
@@ -50,3 +50,21 @@ $fh= 7579 Hz $
 *Grafikon:*
 
 <img width="743" height="503" alt="image" src="https://github.com/user-attachments/assets/25fbdb0c-90b8-4004-8b46-44754a6d4cb1" />
+
+
+
+#RC szűrő
+
+Szul.ido:2007.03.07
+
+Felüláteresztő Rc szűrő
+
+*Adatok*:
+
+$R = 7 Ohm $
+$C = 3 uF$
+
+
+
+
+
