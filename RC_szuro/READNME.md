@@ -61,9 +61,8 @@ Szul.ido:2007.03.07
 Felüláteresztő Rc szűrő
 
 *Adatok:*  
-
-$  R  = 7   Ohm  $  
-$  C  = 3   uF  $  
+$R  = 7   Ohm  $      
+$C  = 3   uF  $      
 
 ---
 
