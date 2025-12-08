@@ -6,7 +6,7 @@
 **Felelős személy**: Mihalkó Sándor 
 **Cél**: A DVB-T jel minőségi paramétereinek mérése.  
 
----
+--
 
 ### 1. **Bevezetés**
 
